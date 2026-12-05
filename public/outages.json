@@ -1,173 +1,133 @@
 {
-  "updatedAt": "2026-11-28T05:41:33.252Z",
+  "updatedAt": "2026-12-05T05:27:06.378Z",
   "notices": [
     {
-      "localidad": "Usaquén",
-      "date": "2026-11-30",
-      "barrios": "Horizontes Norte, La Esperanza, San Norte, Los Alpes Sector, San Norte, Ginebra, Bellavista y Unicerros, San, Sagrado Corazón, Monte Arroyo, Ciudadela Real, La Glorieta, Usaquén, Casa Cristo Rey, Cerros de Santa Bárbara, Urbanización Furatena, Santa Ana Oriental, La Franja de Buenavista, La Llanurita II, Chaparral, Nuevo Horizonte, La Llanurita, Horizontes Usaquén, La Frontera, Arenera Buenavista, La Estrellita, Buenavista II Sector, El Cerro Parte Baja (Villa Nydia), Terrazas de San Ángel, Santa Cecilia Baja, Santa Cecilia Parte Baja, La Perla Oriental, Usaquén, Urbanización Portal de Siena, El Cerro Occidental, Agua Dulce, Los Naranjos, Cerros Norte, Altos de Serrezuela, El Redil, El Codito, Santa Cecilia Norte Parte Alta, La Cañada, El Pañuelito, Cerros de Los Alpes, Bosques de Medina, Sierras del Moral, Tibabita 2, El Pinar de Santa Bárbara, Delicias del Carmen, Bosque de Soratama, Barrancas Oriental, Bocacolina El Cedro, Bosque de Pinos III, Barrancas Oriental - La Roca (Predio), Barrancas Oriental - Servita, Mirador del Norte, Arauquita, Arauquita II Sector, Horizontes, Buenavista La Estrellita II, Ibiza, Barrancas Alto, Balcones de Vista Hermosa, Buenavista, Soratama, Lote 95 Anexo Barrio Soratama",
-      "addressRange": "De la Calle 119 a la Calle 198, entre la Carrera 7 a la Carrera 10 Este",
-      "hours": "9:00 p.m. 7 horas",
-      "detail": "De la Calle 119 a la Calle 198, entre la Carrera 7 a la Carrera 10 Este"
-    },
-    {
-      "localidad": "Engativá",
-      "date": "2026-12-01",
-      "barrios": "Bonanza, Palo Blanco",
-      "addressRange": "De la Calle 80 a la Calle 69 A, entre la Carrera 70 a la Carrera 72",
-      "hours": "9:00 a.m. 24 horas",
-      "detail": "De la Calle 80 a la Calle 69 A, entre la Carrera 70 a la Carrera 72"
-    },
-    {
-      "localidad": "Chapinero",
-      "date": "2026-12-01",
-      "barrios": "Chapinero Norte, Quinta Camacho",
-      "addressRange": "De la Calle 72 a la Calle 60, entre la Carrera 9 a la Carrera 14",
-      "hours": "9:00 a.m. 24 horas",
-      "detail": "De la Calle 72 a la Calle 60, entre la Carrera 9 a la Carrera 14"
-    },
-    {
-      "localidad": "Antonio Nariño",
-      "date": "2026-12-01",
-      "barrios": "Sena y Eduardo Frey",
-      "addressRange": "De la Calle 12 Sur a la Calle 32 Sur, entre la Avenida Carrera 30 a la Transversal 31 o Transversal 35",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Calle 12 Sur a la Calle 32 Sur, entre la Avenida Carrera 30 a la Transversal 31 o Transversal 35"
-    },
-    {
-      "localidad": "Fontibón",
-      "date": "2026-12-01",
-      "barrios": "Montevideo, Granjas de Techo",
-      "addressRange": "De la Calle 20 a la Avenida Calle 22, entre la Avenida Carrera 68 a la Avenida Carrera 68D",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Calle 20 a la Avenida Calle 22, entre la Avenida Carrera 68 a la Avenida Carrera 68D"
-    },
-    {
-      "localidad": "Fontibón",
-      "date": "2026-12-01",
-      "barrios": "Centro Fontibón, La Giralda, La Cabaña, Belén, Versalles, Villa Carmenza, Atahualpa, San Pablo Jericó, Brisas, Aldea, Puente Grande y Charco Urbano",
-      "addressRange": "De la Avenida Calle 17 a la Avenida Calle 24, entre la Carrera 97 a la Carrera 137",
+      "localidad": "Suba",
+      "date": "2026-12-09",
+      "barrios": "San Carlos de Suba, Bilbao, Tibabuyes Occidental",
+      "addressRange": "De la Carrera 136A a la Carrera 153A, entre la Calle 142 a la Calle 144",
       "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Avenida Calle 17 a la Avenida Calle 24, entre la Carrera 97 a la Carrera 137"
+      "detail": "De la Carrera 136A a la Carrera 153A, entre la Calle 142 a la Calle 144"
     },
     {
-      "localidad": "Bosa",
-      "date": "2026-12-01",
-      "barrios": "El Remanso, Independencia, La Vega San Bernardino, Los Laureles, Potreritos, Providencia, Remanso Urbano, Remanso, San Bernardino, San Bernardino XVIII, San Diego Bosa, Villa Emma",
-      "addressRange": "De la Carrera 87H a la Carrera 87K, entre la Calle 69 Sur a la Calle 70 Sur De la Carrera 86B a la Transversal 88C, entre la Calle 70A Sur a la Calle 73A Sur De la Carrera 86D a la Carrera 91, entre la Calle 73A Sur a la Calle 94A Sur",
+      "localidad": "Suba",
+      "date": "2026-12-09",
+      "barrios": "Mirandela, Casa Blanca Suba I",
+      "addressRange": "De la Carrera 45 a la Carrera 80, entre la Calle 183 a la Calle 201",
       "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 87H a la Carrera 87K, entre la Calle 69 Sur a la Calle 70 Sur De la Carrera 86B a la Transversal 88C, entre la Calle 70A Sur a la Calle 73A Sur De la Carrera 86D a la Carrera 91, entre la Calle 73A Sur a la Calle 94A Sur"
-    },
-    {
-      "localidad": "Bosa",
-      "date": "2026-12-01",
-      "barrios": "Bosa la Estación",
-      "addressRange": "De la Calle 57 Sur a la Calle 35H, entre la Carrera 75 a la Carrera 80",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Calle 57 Sur a la Calle 35H, entre la Carrera 75 a la Carrera 80"
-    },
-    {
-      "localidad": "Kennedy",
-      "date": "2026-12-01",
-      "barrios": "Patio Bonito",
-      "addressRange": "De la Calle 5B a la Calle 38 Sur, entre la Carrera 86 a la Carrera 89",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Calle 5B a la Calle 38 Sur, entre la Carrera 86 a la Carrera 89"
-    },
-    {
-      "localidad": "Fontibón",
-      "date": "2026-12-02",
-      "barrios": "Guadual, La Laguna, El Carmen de Fontibón y San Pedro de Los Robles",
-      "addressRange": "De la Diagonal 16 a la Calle 17, entre la Carrera 96A a la Carrera 107A",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Diagonal 16 a la Calle 17, entre la Carrera 96A a la Carrera 107A"
-    },
-    {
-      "localidad": "Bosa",
-      "date": "2026-12-02",
-      "barrios": "El Jardín, El Toche, La Esperanza Bosa, La Isla, La Primavera Bosa, Manzanares, San Diego, San Eugenio, San José",
-      "addressRange": "De la Diagonal 73G Sur a la Calle 94A Sur, entre la Carrera 77G a la Carrera 87I",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Diagonal 73G Sur a la Calle 94A Sur, entre la Carrera 77G a la Carrera 87I"
-    },
-    {
-      "localidad": "Ciudad Bolívar",
-      "date": "2026-12-02",
-      "barrios": "El Ensueño, Sierra Morena, Verona, Bellavista, Jerusalem, Los Laureles II, Arborizadora Alta II",
-      "addressRange": "De la Transversal 49C a la Calle 62D Sur, entre la Diagonal 73C Sur a la Carrera 77D",
-      "hours": "8:00 a.m. 24 horas",
-      "detail": "De la Transversal 49C a la Calle 62D Sur, entre la Diagonal 73C Sur a la Carrera 77D"
+      "detail": "De la Carrera 45 a la Carrera 80, entre la Calle 183 a la Calle 201"
     },
     {
       "localidad": "Usaquén",
-      "date": "2026-12-03",
-      "barrios": "Santa Bárbara Occidental",
+      "date": "2026-12-09",
+      "barrios": "Santa Barbara Occidental",
       "addressRange": "De la Carrera 15 a la Carrera 45, entre la Calle 116 a la Calle 127",
       "hours": "10:00 a.m. 24 horas",
       "detail": "De la Carrera 15 a la Carrera 45, entre la Calle 116 a la Calle 127"
     },
     {
-      "localidad": "Usaquén",
-      "date": "2026-12-03",
-      "barrios": "San José de Usaquén, El Redil, San Antonio Norte, El Rocío Norte, Tibabita",
-      "addressRange": "De la Carrera 7 a la Carrera 15, entre la Calle 170 a la Calle 192",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 7 a la Carrera 15, entre la Calle 170 a la Calle 192"
+      "localidad": "Fontibón",
+      "date": "2026-12-09",
+      "barrios": "Puerta Teja",
+      "addressRange": "De la Calle 26 a la Calle 24, entre la Carrera 86 a la Carrera 96",
+      "hours": "9:00 a.m. 24 horas",
+      "detail": "De la Calle 26 a la Calle 24, entre la Carrera 86 a la Carrera 96"
     },
     {
-      "localidad": "Antonio Nariño",
-      "date": "2026-12-03",
-      "barrios": "Remanso Sur",
-      "addressRange": "De la Diagonal 16 Sur a la Calle 27 Sur, entre la Transversal 31 a la Carrera 39",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Diagonal 16 Sur a la Calle 27 Sur, entre la Transversal 31 a la Carrera 39"
-    },
-    {
-      "localidad": "Antonio Nariño",
-      "date": "2026-12-03",
-      "barrios": "Gustavo Restrepo, Granjas de San Pablo",
-      "addressRange": "De la Calle 34 Sur a la Diagonal 45 Sur, entre la Carrera 13K a la Avenida Carrera 14",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Calle 34 Sur a la Diagonal 45 Sur, entre la Carrera 13K a la Avenida Carrera 14"
+      "localidad": "Engativá",
+      "date": "2026-12-09",
+      "barrios": "Compensar, El Tiempo, Jardin Botánico",
+      "addressRange": "De la Calle 26 a la Calle 53, entre la Carrera 68 a la Carrera 70",
+      "hours": "9:00 a.m. 24 horas",
+      "detail": "De la Calle 26 a la Calle 53, entre la Carrera 68 a la Carrera 70"
     },
     {
       "localidad": "Fontibón",
-      "date": "2026-12-03",
-      "barrios": "Brisas Aldea Fontibón, Atahualpa",
-      "addressRange": "De la Avenida Calle 22 a la Avenida Calle 24, entre la Carrera 116 a la Carrera 129",
-      "hours": "7:00 a.m. 27 horas",
-      "detail": "De la Avenida Calle 22 a la Avenida Calle 24, entre la Carrera 116 a la Carrera 129"
+      "date": "2026-12-09",
+      "barrios": "Villemar, Fontibón Centro",
+      "addressRange": "De la Avenida Calle 17 a la Calle 22, entre la Carrera 96 a la Carrera 102",
+      "hours": "7:00 a.m. 26 horas",
+      "detail": "De la Avenida Calle 17 a la Calle 22, entre la Carrera 96 a la Carrera 102"
     },
     {
-      "localidad": "Puente Aranda",
-      "date": "2026-12-03",
-      "barrios": "Pensilvania, Estación Central, Los Ejidos, Zona Industrial, Gorgonzola y Cundinamarca",
-      "addressRange": "De la Avenida Calle 6 a la Calle 23, entre la Avenida Carrera 30 a la Carrera 50",
+      "localidad": "Bosa",
+      "date": "2026-12-09",
+      "barrios": "El Remanso, Independencia, La Vega San Bernardino, Los Laureles, Potreritos, Providencia, Remanso Urbano, Remanso, San Bernardino, San Bernardino XVIII, San Diego-Bosa, Villa Emma",
+      "addressRange": "De la Carrera 87H a la Carrera 87K, entre la Calle 69 Sur a la Calle 70 Sur De la Carrera 86B a la Transversal 88C, entre la Calle 70A Sur a la Calle 73A Sur De la Carrera 86D a la Carrera 91, entre la Calle 73A Sur a la Calle 94A Sur",
       "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Avenida Calle 6 a la Calle 23, entre la Avenida Carrera 30 a la Carrera 50"
+      "detail": "De la Carrera 87H a la Carrera 87K, entre la Calle 69 Sur a la Calle 70 Sur De la Carrera 86B a la Transversal 88C, entre la Calle 70A Sur a la Calle 73A Sur De la Carrera 86D a la Carrera 91, entre la Calle 73A Sur a la Calle 94A Sur"
+    },
+    {
+      "localidad": "Usaquén",
+      "date": "2026-12-10",
+      "barrios": "Molinos Norte, Rincón del Chicó, San Patricio, Santa Bibiana",
+      "addressRange": "De la Carrera 11 a la Carrera 45, entre la Calle 104 a la Calle 116",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Carrera 11 a la Carrera 45, entre la Calle 104 a la Calle 116"
     },
     {
       "localidad": "Suba",
-      "date": "2026-12-03",
-      "barrios": "Almirante Colón, Altos de Chozica, Altos de Suba, Atenas, Barajas Norte, Casa Blanca, Suba Ciudad Hunza, Ciudad Jardín Norte, El Plan, Escuela de Carabineros, Gilmar, Iberia, Las Villas, Los Naranjos, Niza Norte, Niza Suba, San José de Bavaria, Suba Cerros, Suba Urbano, Tuna Alta Vereda, Suba Cerros II, Vereda Suba, naranjos, Villa Alcanzar, Villa Elisa",
-      "addressRange": "De la Diagonal 157 hasta la Calle 127C, entre la Carrera 72 a la Carrera 79C",
-      "hours": "10:00 a.m. 12 horas",
-      "detail": "De la Diagonal 157 hasta la Calle 127C, entre la Carrera 72 a la Carrera 79C"
+      "date": "2026-12-10",
+      "barrios": "Las Fores, Bosques de San Jorge, Campanella, El Pino, El Poa",
+      "addressRange": "De la Carrera 92 a la Carrera 104, entre la Calle 145 a la Calle 153",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Carrera 92 a la Carrera 104, entre la Calle 145 a la Calle 153"
     },
     {
-      "localidad": "Ciudad Bolívar",
-      "date": "2026-12-03",
-      "barrios": "El Ensueño, Sierra Morena, Verona, Bellavista, Jerusalem, Los Laureles II, Arborizadora Alta II",
-      "addressRange": "De la Calle 17C Sur a la Calle 74B Sur, entre la Avenida Carrera 1 a la Avenida Carrera 14",
-      "hours": "8:00 a.m. 24 horas",
-      "detail": "De la Calle 17C Sur a la Calle 74B Sur, entre la Avenida Carrera 1 a la Avenida Carrera 14"
+      "localidad": "Chapinero",
+      "date": "2026-12-10",
+      "barrios": "El Chicó, Chicó Norte, Chicó Norte II Sector",
+      "addressRange": "De la Carrera 8A a la Carrera 15, entre la Calle 88 a la Calle 100",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Carrera 8A a la Carrera 15, entre la Calle 88 a la Calle 100"
     },
     {
-      "localidad": "Ciudad Bolívar",
-      "date": "2026-12-03",
-      "barrios": "Gran Yomasa, La Cabaña, La Andrea, Tejares",
-      "addressRange": "De la Calle 84 Sur a la Calle 75 Sur, entre la Carrera 14 a la Carrera 4",
+      "localidad": "Usaquén",
+      "date": "2026-12-10",
+      "barrios": "San Cristóbal Norte, Santa Teresa",
+      "addressRange": "De la Carrera 8A a la Carrera 9, entre la Calle 163A a la Calle 170",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Carrera 8A a la Carrera 9, entre la Calle 163A a la Calle 170"
+    },
+    {
+      "localidad": "Barrios Unidos",
+      "date": "2026-12-10",
+      "barrios": "Entre Ríos, Patria",
+      "addressRange": "De la Calle 80 a la Calle 90, entre la Carrera 30 a la Carrera 68",
       "hours": "9:00 a.m. 24 horas",
-      "detail": "De la Calle 84 Sur a la Calle 75 Sur, entre la Carrera 14 a la Carrera 4"
+      "detail": "De la Calle 80 a la Calle 90, entre la Carrera 30 a la Carrera 68"
+    },
+    {
+      "localidad": "Fontibón",
+      "date": "2026-12-10",
+      "barrios": "El Chanco I, II, Kassandra, El Charco",
+      "addressRange": "De la Avenida Calle 17 a la Calle 12B, entre la Carrera 123 a la Carrera 139",
+      "hours": "7:00 a.m. 26 horas",
+      "detail": "De la Avenida Calle 17 a la Calle 12B, entre la Carrera 123 a la Carrera 139"
+    },
+    {
+      "localidad": "Bosa",
+      "date": "2026-12-10",
+      "barrios": "Danubio Azul, Betania, Chicalá, Brasilia, Brasil, San Martin",
+      "addressRange": "De la Calle 43 Sur a la Calle 59 Sur, entre la Carrera 86 a la Carrera 89B",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Calle 43 Sur a la Calle 59 Sur, entre la Carrera 86 a la Carrera 89B"
+    },
+    {
+      "localidad": "Usaquén",
+      "date": "2026-12-10",
+      "barrios": "Barrancas Oriental Rural, Bosque de Pinos, Bosque de Pinos III, Bosque de Pinos, Santa Cecilia Puente Norte, Barrancas Oriental Rural",
+      "addressRange": "De la Calle 160A a la Calle 163B, entre la Carrera 5 Este a la Carrera 7",
+      "hours": "10:00 a.m. 24 horas",
+      "detail": "De la Calle 160A a la Calle 163B, entre la Carrera 5 Este a la Carrera 7"
+    },
+    {
+      "localidad": "San Cristóbal",
+      "date": "2026-12-10",
+      "barrios": "Yomasa, Fiscala Alta, Ciudad Londres I, Juan Rey (La Paz), Tibaque, Arboleda Santa Teresita, Chiguaza Rural, Juan Rey Sur",
+      "addressRange": "De la Calle 71 Bis S, entre la Carrera 15A E a la Carrera 15E",
+      "hours": "8:00 a.m. 24 horas",
+      "detail": "De la Calle 71 Bis S, entre la Carrera 15A E a la Carrera 15E"
     }
   ]
 }
