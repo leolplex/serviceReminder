@@ -1,101 +1,13 @@
 {
-  "updatedAt": "2026-12-12T13:08:06.843Z",
+  "updatedAt": "2026-12-28T01:20:31.480Z",
   "notices": [
     {
-      "localidad": "Chapinero",
-      "date": "2026-12-14",
-      "barrios": "Chicó Norte III Sector, Santa Bibiana, Rincón del Chicó",
-      "addressRange": "De la Carrera 11 a la Carrera 45, entre la Calle 92 a la Calle 106",
+      "localidad": "Usaquén",
+      "date": "2026-12-29",
+      "barrios": "Molinos Norte, Escuela de Infantería, Santa Ana Occidental",
+      "addressRange": "De la Carrera 7 a la Carrera 11, entre la Calle 106 a la Calle 116",
       "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 11 a la Carrera 45, entre la Calle 92 a la Calle 106"
-    },
-    {
-      "localidad": "Chapinero",
-      "date": "2026-12-14",
-      "barrios": "El Chicó, Chicó Norte, Chicó Norte II Sector, Escuela de Infantería, Rincón del Chicó, Santa Ana Occidental, Molinos Norte",
-      "addressRange": "De la Carrera 7 a la Carrera 15, entre la Calle 88 a la Calle 116",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 7 a la Carrera 15, entre la Calle 88 a la Calle 116"
-    },
-    {
-      "localidad": "Suba",
-      "date": "2026-12-14",
-      "barrios": "Andes Norte, Julio Flórez, Santa Rosa",
-      "addressRange": "De la Transversal 60 a la Carrera 71, entre la Calle 100 a la Calle 116",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Transversal 60 a la Carrera 71, entre la Calle 100 a la Calle 116"
-    },
-    {
-      "localidad": "Suba",
-      "date": "2026-12-14",
-      "barrios": "Mónaco, Batán",
-      "addressRange": "De la Avenida Carrera 45 a la Carrera 55A, entre la Calle 108 a la Calle 127",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Avenida Carrera 45 a la Carrera 55A, entre la Calle 108 a la Calle 127"
-    },
-    {
-      "localidad": "Kennedy",
-      "date": "2026-12-14",
-      "barrios": "Lusitania",
-      "addressRange": "De la Avenida Calle 6 a la Avenida Calle 13, entre la Avenida Carrera 68 a la Avenida Carrera 68G",
-      "hours": "7:00 a.m. 26 horas",
-      "detail": "De la Avenida Calle 6 a la Avenida Calle 13, entre la Avenida Carrera 68 a la Avenida Carrera 68G"
-    },
-    {
-      "localidad": "Puente Aranda",
-      "date": "2026-12-14",
-      "barrios": "Estación Central",
-      "addressRange": "De la Avenida Calle 13 a la Calle 17, entre la Avenida Carrera 30 a la Carrera 34",
-      "hours": "7:00 a.m. 26 horas",
-      "detail": "De la Avenida Calle 13 a la Calle 17, entre la Avenida Carrera 30 a la Carrera 34"
-    },
-    {
-      "localidad": "San Cristóbal",
-      "date": "2026-12-14",
-      "barrios": "La Victoria, La Gloria Occidental, Villa del Cerro",
-      "addressRange": "De la Carrera 6 Este a la Carrera 1F, entre la Avenida Calle 37B Sur a la Calle 47 Sur",
-      "hours": "9:00 a.m. 24 horas",
-      "detail": "De la Carrera 6 Este a la Carrera 1F, entre la Avenida Calle 37B Sur a la Calle 47 Sur"
-    },
-    {
-      "localidad": "Rafael Uribe Uribe",
-      "date": "2026-12-14",
-      "barrios": "El Playón, Arboleda Sur, Guiparma",
-      "addressRange": "De la Calle 48B Sur a la Calle 49I Sur, entre la Carrera 12A a la Carrera 9",
-      "hours": "9:00 a.m. 24 horas",
-      "detail": "De la Calle 48B Sur a la Calle 49I Sur, entre la Carrera 12A a la Carrera 9"
-    },
-    {
-      "localidad": "Suba",
-      "date": "2026-12-15",
-      "barrios": "San Carlos de Suba, Bilbao, Tibabuyes Occidental",
-      "addressRange": "De la Carrera 136A a la Carrera 153A, entre la Calle 142 a la Calle 144",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 136A a la Carrera 153A, entre la Calle 142 a la Calle 144"
-    },
-    {
-      "localidad": "Suba",
-      "date": "2026-12-15",
-      "barrios": "Prado Pinzón",
-      "addressRange": "De la Carrera 45 a la Carrera 55A, entre la Calle 138 a la Calle 149",
-      "hours": "10:00 a.m. 24 horas",
-      "detail": "De la Carrera 45 a la Carrera 55A, entre la Calle 138 a la Calle 149"
-    },
-    {
-      "localidad": "Fontibón",
-      "date": "2026-12-15",
-      "barrios": "El Chanco I y II, El Chanco Rural II y III y Kassandra",
-      "addressRange": "De la Calle 13 a la Avenida Calle 17, entre la Avenida Carrera 123 a la Carrera 137",
-      "hours": "7:00 a.m. 26 horas",
-      "detail": "De la Calle 13 a la Avenida Calle 17, entre la Avenida Carrera 123 a la Carrera 137"
-    },
-    {
-      "localidad": "Fontibón",
-      "date": "2026-12-17",
-      "barrios": "Belén, El Carmen, Fontibón",
-      "addressRange": "De la Diagonal 16 a la Calle 22, entre la Carrera 106 a la Carrera 116",
-      "hours": "7:00 a.m. 26 horas",
-      "detail": "De la Diagonal 16 a la Calle 22, entre la Carrera 106 a la Carrera 116"
+      "detail": "De la Carrera 7 a la Carrera 11, entre la Calle 106 a la Calle 116"
     }
   ]
 }
