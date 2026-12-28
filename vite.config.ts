@@ -41,7 +41,7 @@ export default defineConfig({
           target: 'https://www.acueducto.com.co',
         changeOrigin: true,
         secure: true,
-        rewrite: () => '/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes/cortes+de+la+semana',
+        rewrite: () => '/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes',
       },
     },
   },

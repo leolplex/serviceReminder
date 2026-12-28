@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { scrapeOfficialHtml } from '../src/acueductoScraperCore.ts'
 import { LOCALIDADES } from '../src/localidades.ts'
 
-const sourceUrl = 'https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes/cortes+de+la+semana'
+const sourceUrl = 'https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes'
 const outputPath = 'public/outages.json'
 const localidades = LOCALIDADES
 

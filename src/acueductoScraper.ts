@@ -4,7 +4,7 @@ import type { OutageSource } from './ports'
 
 export { parseDate, rowCells, scrapeOfficialHtml, stripHtml }
 
-export const ACUEDUCTO_SOURCE_URL = 'https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes/cortes+de+la+semana'
+export const ACUEDUCTO_SOURCE_URL = 'https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes'
 export const ACUEDUCTO_FETCH_URL = import.meta.env.DEV ? '/api/acueducto' : `${import.meta.env.BASE_URL}outages.json`
 
 export const fetchOfficialOutages = async (localidades: string[], fetcher: typeof fetch = fetch) => {

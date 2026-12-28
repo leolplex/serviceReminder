@@ -37,7 +37,7 @@ Los despliegues se ejecutan automáticamente desde GitHub Actions al actualizar 
 
 La información proviene del boletín semanal oficial del Acueducto de Bogotá.
 
-https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes/cortes+de+la+semana
+https://www.acueducto.com.co/wps/portal/EAB2/Home/atencion-al-usuario/programacion_cortes
 
 ## Configuración de Supabase
 
